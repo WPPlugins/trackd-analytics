@@ -1,0 +1,673 @@
+# Copyright (C) 2026 trackd.one
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-06T16:44:39+00:00\n"
+"Project-Id-Version: trackd.one – Privacy-friendly Analytics 1.3.6\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/trackd-analytics\n"
+"X-Domain: trackd-analytics\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: trackd-analytics.php:3
+msgid "trackd.one – Privacy-friendly Analytics"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: trackd-analytics.php:4
+msgid "https://trackd.one/docs/wordpress/"
+msgstr ""
+
+#. Description of the plugin
+#: trackd-analytics.php:5
+msgid "Cookieless, privacy-friendly analytics by trackd.one: pageviews, WooCommerce revenue, form submissions, downloads and outbound links. No cookies, no fingerprinting."
+msgstr ""
+
+#. Author of the plugin
+#: trackd-analytics.php:9
+#: includes/class-trackd-admin.php:42
+msgid "trackd.one"
+msgstr ""
+
+#. Author URI of the plugin
+#: trackd-analytics.php:10
+msgid "https://trackd.one"
+msgstr ""
+
+#: includes/class-trackd-admin.php:41
+#: includes/class-trackd-admin.php:555
+msgid "trackd.one Analytics"
+msgstr ""
+
+#: includes/class-trackd-admin.php:246
+msgid "Settings"
+msgstr ""
+
+#: includes/class-trackd-admin.php:264
+msgid "trackd.one is active but not tracking yet: enter your Website ID."
+msgstr ""
+
+#: includes/class-trackd-admin.php:266
+#: includes/class-trackd-admin.php:281
+#: includes/class-trackd-dashboard-widget.php:223
+#: includes/class-trackd-dashboard-widget.php:226
+#: includes/class-trackd-dashboard-widget.php:232
+#: includes/class-trackd-dashboard-widget.php:238
+msgid "Open settings"
+msgstr ""
+
+#: includes/class-trackd-admin.php:285
+msgid "trackd.one: the proxy key is invalid or was revoked (e.g. after a team change or a website transfer), so no tracking requests are forwarded. Create a new proxy key in the trackd.one dashboard and save it in the plugin settings."
+msgstr ""
+
+#: includes/class-trackd-admin.php:292
+msgid "trackd.one: visitor requests reach WordPress through a CDN or proxy (e.g. Cloudflare), but \"Site is behind a proxy/CDN\" is off. The plugin then forwards the address of the CDN instead of the visitor's, so visitors are counted wrongly and have no country. If every request passes through that CDN or proxy, enable \"Site is behind a proxy/CDN\" in the proxy settings."
+msgstr ""
+
+#: includes/class-trackd-admin.php:299
+msgid "trackd.one: visitor requests reach WordPress from a private or local address, so the visitor IP is unknown and these requests are not forwarded. If your site is behind a proxy, load balancer or CDN, enable \"Site is behind a proxy/CDN\" in the proxy settings."
+msgstr ""
+
+#: includes/class-trackd-admin.php:345
+msgid "Leave empty to keep the saved key"
+msgstr ""
+
+#. translators: %s: masked key, e.g. "tp_1a2b…••••••".
+#: includes/class-trackd-admin.php:351
+#, php-format
+msgid "Saved: %s"
+msgstr ""
+
+#: includes/class-trackd-admin.php:359
+msgid "Remove saved key"
+msgstr ""
+
+#: includes/class-trackd-admin.php:370
+msgid "This website uses trackd.one, a privacy-friendly analytics service by Mignuti Media (Germany), which processes the data on our behalf (data processing agreement). No cookies are set and nothing is stored on your device."
+msgstr ""
+
+#: includes/class-trackd-admin.php:372
+msgid "For each page view the following is processed: the page address without query parameters (except the campaign parameters utm_*), the page title, the referring page, language, device type and browser/operating system family derived from the request headers, and the country derived from the IP address. The IP address and the full user agent are not stored. To count visitors, a hash is formed from the IP address and a random value that changes daily; it cannot be traced back to you. Individual records are deleted after 400 days. The service is hosted by Cloudflare in the EU."
+msgstr ""
+
+#: includes/class-trackd-admin.php:374
+msgid "For orders in our shop, the order total, currency, order number and the products ordered are also transmitted — no customer data."
+msgstr ""
+
+#: includes/class-trackd-admin.php:376
+msgid "Legal basis is Art. 6(1)(f) GDPR (our legitimate interest in analysing and improving our website). If your browser sends the Global Privacy Control or Do Not Track signal, no data is collected."
+msgstr ""
+
+#: includes/class-trackd-admin.php:404
+#: includes/class-trackd-admin.php:743
+msgid "on"
+msgstr ""
+
+#: includes/class-trackd-admin.php:404
+msgid "off"
+msgstr ""
+
+#: includes/class-trackd-admin.php:417
+msgid "More details"
+msgstr ""
+
+#: includes/class-trackd-admin.php:470
+msgid "With an API key, the plugin checks here whether data arrives."
+msgstr ""
+
+#: includes/class-trackd-admin.php:471
+msgid "Add API key"
+msgstr ""
+
+#. translators: %s: number of pageviews.
+#: includes/class-trackd-admin.php:478
+#, php-format
+msgid "Connected: %s pageview in the last 24 hours."
+msgid_plural "Connected: %s pageviews in the last 24 hours."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-trackd-admin.php:481
+msgid "Connected, but no pageviews arrived in the last 24 hours. Open the site in a private window (excluded roles are not counted) and check again."
+msgstr ""
+
+#. translators: 1: domain in trackd.one, 2: host of this site.
+#: includes/class-trackd-admin.php:485
+#, php-format
+msgid "The Website ID belongs to the domain %1$s, but this site runs on %2$s — trackd.one discards these pageviews. Change the domain in the trackd.one dashboard."
+msgstr ""
+
+#: includes/class-trackd-admin.php:489
+msgid "trackd.one does not know this Website ID for your API key. Check the ID (General tab)."
+msgstr ""
+
+#: includes/class-trackd-admin.php:493
+msgid "The API key is invalid or was revoked."
+msgstr ""
+
+#: includes/class-trackd-admin.php:497
+msgid "The trackd.one account has no active plan, so no data is being recorded."
+msgstr ""
+
+#: includes/class-trackd-admin.php:501
+msgid "The connection check needs an API key of the Pro plan or above."
+msgstr ""
+
+#: includes/class-trackd-admin.php:504
+msgid "The trackd.one account of this API key is suspended, so no data is being recorded. Contact trackd.one support."
+msgstr ""
+
+#: includes/class-trackd-admin.php:508
+#: includes/class-trackd-dashboard-widget.php:232
+msgid "trackd.one refused this API key (HTTP 403). Check the key in the trackd.one dashboard."
+msgstr ""
+
+#: includes/class-trackd-admin.php:511
+#: includes/class-trackd-admin.php:589
+msgid "trackd.one could not be reached for the check. Try again in a minute."
+msgstr ""
+
+#: includes/class-trackd-admin.php:540
+msgid "General"
+msgstr ""
+
+#: includes/class-trackd-admin.php:541
+msgid "Events & shop"
+msgstr ""
+
+#: includes/class-trackd-admin.php:542
+msgid "Privacy"
+msgstr ""
+
+#: includes/class-trackd-admin.php:543
+#: includes/class-trackd-admin.php:822
+#: includes/class-trackd-admin.php:826
+msgid "API key"
+msgstr ""
+
+#: includes/class-trackd-admin.php:544
+#: includes/class-trackd-admin.php:850
+msgid "Proxy mode"
+msgstr ""
+
+#: includes/class-trackd-admin.php:557
+msgid "Privacy-friendly analytics without cookies or fingerprinting."
+msgstr ""
+
+#: includes/class-trackd-admin.php:563
+msgid "Active"
+msgstr ""
+
+#: includes/class-trackd-admin.php:564
+msgid "This site is being measured"
+msgstr ""
+
+#: includes/class-trackd-admin.php:566
+msgid "Not tracking yet"
+msgstr ""
+
+#: includes/class-trackd-admin.php:567
+msgid "Enter your Website ID to start."
+msgstr ""
+
+#: includes/class-trackd-admin.php:575
+msgid "The script is served through this site (proxy mode)."
+msgstr ""
+
+#: includes/class-trackd-admin.php:576
+msgid "The script loads from the trackd server."
+msgstr ""
+
+#. translators: %s: link to the trackd.one dashboard.
+#: includes/class-trackd-admin.php:581
+#: includes/class-trackd-admin.php:642
+#, php-format
+msgid "Find it in the %s under your website → Settings → Install. The website domain there must match this site's domain."
+msgstr ""
+
+#: includes/class-trackd-admin.php:582
+#: includes/class-trackd-admin.php:643
+msgid "trackd.one dashboard"
+msgstr ""
+
+#: includes/class-trackd-admin.php:589
+msgid "Checking the connection to trackd.one …"
+msgstr ""
+
+#: includes/class-trackd-admin.php:594
+msgid "Enabled features"
+msgstr ""
+
+#: includes/class-trackd-admin.php:596
+#: includes/class-trackd-dashboard-widget.php:268
+msgid "Pageviews"
+msgstr ""
+
+#: includes/class-trackd-admin.php:597
+msgid "Web Vitals"
+msgstr ""
+
+#: includes/class-trackd-admin.php:598
+msgid "Heatmaps"
+msgstr ""
+
+#: includes/class-trackd-admin.php:599
+msgid "Automatic events"
+msgstr ""
+
+#: includes/class-trackd-admin.php:601
+#: includes/class-trackd-admin.php:725
+msgid "WooCommerce"
+msgstr ""
+
+#: includes/class-trackd-admin.php:603
+msgid "Consent mode"
+msgstr ""
+
+#: includes/class-trackd-admin.php:604
+#: includes/class-trackd-admin.php:861
+msgid "Proxy"
+msgstr ""
+
+#: includes/class-trackd-admin.php:605
+msgid "Dashboard widget"
+msgstr ""
+
+#: includes/class-trackd-admin.php:607
+msgid "Excluded pages"
+msgstr ""
+
+#: includes/class-trackd-admin.php:613
+#: includes/class-trackd-dashboard-widget.php:321
+msgid "Open in dashboard"
+msgstr ""
+
+#: includes/class-trackd-admin.php:615
+msgid "Check connection"
+msgstr ""
+
+#: includes/class-trackd-admin.php:617
+#: includes/class-trackd-admin.php:910
+msgid "Documentation"
+msgstr ""
+
+#: includes/class-trackd-admin.php:621
+msgid "Settings sections"
+msgstr ""
+
+#: includes/class-trackd-admin.php:632
+msgid "Tracking"
+msgstr ""
+
+#: includes/class-trackd-admin.php:635
+msgid "Website ID"
+msgstr ""
+
+#: includes/class-trackd-admin.php:650
+msgid "Exclude roles"
+msgstr ""
+
+#: includes/class-trackd-admin.php:653
+msgid "Do not track logged-in users with these roles"
+msgstr ""
+
+#: includes/class-trackd-admin.php:661
+msgid "Logged-in users with a checked role are not tracked. Previews, the customizer, feeds and the admin area are never tracked."
+msgstr ""
+
+#: includes/class-trackd-admin.php:665
+msgid "Optional data"
+msgstr ""
+
+#: includes/class-trackd-admin.php:669
+msgid "Measure Core Web Vitals (LCP, CLS, INP, FCP, TTFB)"
+msgstr ""
+
+#: includes/class-trackd-admin.php:670
+msgid "Record click positions for heatmaps"
+msgstr ""
+
+#: includes/class-trackd-admin.php:673
+msgid "Single-page apps and hash routes (#/page) are tracked automatically."
+msgstr ""
+
+#: includes/class-trackd-admin.php:677
+msgid "Exclude pages"
+msgstr ""
+
+#: includes/class-trackd-admin.php:679
+msgid ""
+"/my-account/*\n"
+"/internal/"
+msgstr ""
+
+#: includes/class-trackd-admin.php:680
+msgid "One path per line; these pages are not tracked. * matches everything below, e.g. /my-account/*."
+msgstr ""
+
+#: includes/class-trackd-admin.php:685
+msgid "Advanced"
+msgstr ""
+
+#: includes/class-trackd-admin.php:688
+msgid "Server URL"
+msgstr ""
+
+#: includes/class-trackd-admin.php:692
+msgid "Leave as https://trackd.one unless you run your own trackd server. It must use https:// (http:// only for localhost or 127.0.0.1 when testing locally)."
+msgstr ""
+
+#: includes/class-trackd-admin.php:695
+msgid "Only network administrators can change the server URL."
+msgstr ""
+
+#: includes/class-trackd-admin.php:706
+msgid "Events"
+msgstr ""
+
+#: includes/class-trackd-admin.php:709
+msgid "Track automatically"
+msgstr ""
+
+#: includes/class-trackd-admin.php:713
+msgid "Form submissions (Contact Form 7, WPForms, Elementor Pro) → form_submit"
+msgstr ""
+
+#: includes/class-trackd-admin.php:714
+msgid "File downloads (PDF, ZIP, Office, media, installers) → file_download"
+msgstr ""
+
+#: includes/class-trackd-admin.php:715
+msgid "Clicks on links to other websites → outbound_link"
+msgstr ""
+
+#: includes/class-trackd-admin.php:718
+msgid "Only the form ID, the file address or the link target (host and path, without query string) are sent — never field contents."
+msgstr ""
+
+#: includes/class-trackd-admin.php:727
+msgid "WooCommerce active"
+msgstr ""
+
+#: includes/class-trackd-admin.php:729
+msgid "WooCommerce not active"
+msgstr ""
+
+#: includes/class-trackd-admin.php:734
+msgid "Revenue & shop funnel"
+msgstr ""
+
+#: includes/class-trackd-admin.php:737
+msgid "Report orders as revenue (purchase event with total, currency, order number and order lines) and shop events (product views, add to cart, checkout)"
+msgstr ""
+
+#: includes/class-trackd-admin.php:741
+msgid "Payment status sync (paid later, cancelled, refunded):"
+msgstr ""
+
+#: includes/class-trackd-admin.php:745
+msgid "Needs API key"
+msgstr ""
+
+#: includes/class-trackd-admin.php:748
+msgid "Sent from the order-received page: paid orders as revenue, unpaid ones (pending, on hold, e.g. bank transfer) as pending; trackd.one counts every order number only once, so reloading that page does not count twice. With an API key that may change order status (API key tab), your server also reports each order when it is placed or paid — even if the visitor blocks the script — and syncs payments, cancellations and refunds automatically (queued in the background, retried if trackd.one cannot be reached)."
+msgstr ""
+
+#: includes/class-trackd-admin.php:750
+msgid "WooCommerce is not active — this setting takes effect once it is."
+msgstr ""
+
+#: includes/class-trackd-admin.php:756
+msgid "Ignore test orders"
+msgstr ""
+
+#: includes/class-trackd-admin.php:758
+msgid ""
+"test@example.com\n"
+"@my-agency.com"
+msgstr ""
+
+#: includes/class-trackd-admin.php:759
+msgid "Orders with one of these billing e-mail addresses (or @domains) are not reported. The comparison happens on this site; e-mail addresses are never sent to trackd.one."
+msgstr ""
+
+#: includes/class-trackd-admin.php:766
+msgid "Custom events & goals"
+msgstr ""
+
+#: includes/class-trackd-admin.php:767
+msgid "Measure anything else (newsletter sign-up, button click …) with one line of JavaScript, for example in your theme or a page builder:"
+msgstr ""
+
+#. translators: 1: link to the events docs, 2: link to the goals in the dashboard.
+#: includes/class-trackd-admin.php:773
+#, php-format
+msgid "How it works: %1$s. Turn events into conversions under %2$s."
+msgstr ""
+
+#: includes/class-trackd-admin.php:774
+msgid "Events documentation"
+msgstr ""
+
+#: includes/class-trackd-admin.php:775
+msgid "Events & goals"
+msgstr ""
+
+#: includes/class-trackd-admin.php:784
+msgid "Consent"
+msgstr ""
+
+#: includes/class-trackd-admin.php:787
+msgid "WP Consent API"
+msgstr ""
+
+#: includes/class-trackd-admin.php:790
+msgid "Load only after consent (category \"statistics\")"
+msgstr ""
+
+#: includes/class-trackd-admin.php:793
+msgid "The WP Consent API plugin is not active, so the script is not loaded for anyone until it is."
+msgstr ""
+
+#: includes/class-trackd-admin.php:795
+msgid "trackd.one sets no cookies and stores nothing on the visitor's device. Whether you still need consent is your own assessment as the site operator. If you want to ask for it, enable this option and use a consent banner that supports the WP Consent API."
+msgstr ""
+
+#: includes/class-trackd-admin.php:801
+#: includes/class-trackd-admin.php:912
+msgid "Privacy policy"
+msgstr ""
+
+#. translators: %s: link to the WordPress privacy policy guide.
+#: includes/class-trackd-admin.php:806
+#, php-format
+msgid "Mention trackd.one in your privacy policy. Suggested text (also in the %s):"
+msgstr ""
+
+#: includes/class-trackd-admin.php:807
+msgid "privacy policy guide"
+msgstr ""
+
+#: includes/class-trackd-admin.php:813
+msgid "Copied"
+msgstr ""
+
+#: includes/class-trackd-admin.php:813
+msgid "Copy text"
+msgstr ""
+
+#: includes/class-trackd-admin.php:814
+msgid "Data processing agreement"
+msgstr ""
+
+#: includes/class-trackd-admin.php:816
+msgid "This is a suggestion, not legal advice. Adapt it to your site."
+msgstr ""
+
+#: includes/class-trackd-admin.php:823
+msgid "Optional. The key enables the connection check above, the dashboard widget and — with WooCommerce — the payment status sync."
+msgstr ""
+
+#. translators: %s: link to the API keys page of the trackd.one dashboard.
+#: includes/class-trackd-admin.php:833
+#, php-format
+msgid "Optional. Shows visitors, pageviews and top pages of the last 7 days on the WordPress dashboard (administrators only). Create a key under %s (Pro plan or above)."
+msgstr ""
+
+#: includes/class-trackd-admin.php:834
+msgid "Account → API keys"
+msgstr ""
+
+#: includes/class-trackd-admin.php:839
+msgid "With WooCommerce, a key with the \"orders\" permission also syncs payments, cancellations and refunds."
+msgstr ""
+
+#: includes/class-trackd-admin.php:852
+msgid "Needs proxy key"
+msgstr ""
+
+#: includes/class-trackd-admin.php:855
+#: includes/class-trackd-settings.php:287
+msgid "Proxy mode needs HTTPS: this site is not served over https://, so the script keeps loading directly from the trackd server."
+msgstr ""
+
+#: includes/class-trackd-admin.php:855
+msgid "Needs HTTPS"
+msgstr ""
+
+#: includes/class-trackd-admin.php:858
+msgid "Ad blockers often block analytics hosts. In proxy mode the script and the tracking requests go through this site (/wp-json/tdo/v1/…) and WordPress forwards them to trackd.one."
+msgstr ""
+
+#: includes/class-trackd-admin.php:864
+msgid "Enable proxy mode (serve the script and tracking requests through this site)"
+msgstr ""
+
+#: includes/class-trackd-admin.php:866
+msgid "While forwarding, this server sees the visitor's IP address for a moment and passes it on so trackd.one can derive the daily-rotating visitor hash. The plugin stores no IP addresses; for rate limiting it keeps at most a salted hash of the IP for one minute. Every tracking request then also runs through WordPress (a little server load). If trackd.one cannot be reached, tracking requests are dropped for a minute and the script is served from the last good copy, so your pages stay fast."
+msgstr ""
+
+#: includes/class-trackd-admin.php:868
+msgid "trackd.one repeatedly rejected forwarded tracking requests as too many (HTTP 429) in the last hour, so some events were dropped. If your site has a lot of traffic, contact trackd.one support."
+msgstr ""
+
+#: includes/class-trackd-admin.php:873
+msgid "Proxy key"
+msgstr ""
+
+#. translators: %s: link to the install settings of the website in the trackd.one dashboard.
+#: includes/class-trackd-admin.php:881
+#, php-format
+msgid "Required for proxy mode. Create one in the %s (tab WordPress → Proxy keys)."
+msgstr ""
+
+#: includes/class-trackd-admin.php:882
+msgid "website's install settings"
+msgstr ""
+
+#: includes/class-trackd-admin.php:889
+msgid "Proxy / CDN"
+msgstr ""
+
+#: includes/class-trackd-admin.php:892
+msgid "Site is behind a proxy/CDN (e.g. Cloudflare, load balancer)"
+msgstr ""
+
+#: includes/class-trackd-admin.php:894
+msgid "Only enable this if ALL requests reach WordPress through a proxy, load balancer or CDN that sets these headers. The visitor IP is then taken from CF-Connecting-IP (only for requests from Cloudflare addresses), otherwise from X-Real-IP and, without it, from the last X-Forwarded-For entry; the country from CF-IPCountry (Cloudflare) or CloudFront-Viewer-Country (only together with CloudFront-Viewer-Address). Your proxy must overwrite X-Real-IP if it sends it; if it only appends X-Forwarded-For (many cloud load balancers), let X-Forwarded-For win with the filter trackd_client_ip_source (value x-forwarded-for). Warning: if the site is also reachable directly, visitors can fake these headers and falsify your statistics. Without a country header the country stays unknown."
+msgstr ""
+
+#: includes/class-trackd-admin.php:903
+msgid "Saves the settings of all tabs."
+msgstr ""
+
+#: includes/class-trackd-admin.php:908
+msgid "Dashboard"
+msgstr ""
+
+#: includes/class-trackd-connection.php:88
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: includes/class-trackd-dashboard-widget.php:59
+msgid "trackd.one – last 7 days"
+msgstr ""
+
+#: includes/class-trackd-dashboard-widget.php:71
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-trackd-dashboard-widget.php:196
+msgid "Loading statistics …"
+msgstr ""
+
+#: includes/class-trackd-dashboard-widget.php:196
+#: includes/class-trackd-dashboard-widget.php:244
+msgid "The statistics could not be loaded. Please try again in a minute."
+msgstr ""
+
+#: includes/class-trackd-dashboard-widget.php:223
+msgid "The API key was not accepted. Create a new key in the trackd.one dashboard and save it in the plugin settings."
+msgstr ""
+
+#: includes/class-trackd-dashboard-widget.php:226
+msgid "This API key has no access to the Read API (Pro plan or above). Tracking continues."
+msgstr ""
+
+#: includes/class-trackd-dashboard-widget.php:229
+msgid "The trackd.one account of this API key is suspended. Contact trackd.one support."
+msgstr ""
+
+#: includes/class-trackd-dashboard-widget.php:235
+msgid "Analytics reads are paused for this trackd.one account because it was above its event limit for two months. Tracking continues."
+msgstr ""
+
+#: includes/class-trackd-dashboard-widget.php:238
+msgid "The website was not found for this API key. Check the Website ID and that the key belongs to an account with access to it."
+msgstr ""
+
+#: includes/class-trackd-dashboard-widget.php:241
+msgid "The trackd.one server could not be reached. Please try again in a minute."
+msgstr ""
+
+#: includes/class-trackd-dashboard-widget.php:264
+msgid "Visitors"
+msgstr ""
+
+#: includes/class-trackd-dashboard-widget.php:271
+msgid "Top pages"
+msgstr ""
+
+#: includes/class-trackd-dashboard-widget.php:273
+msgid "No pageviews in the last 7 days yet."
+msgstr ""
+
+#: includes/class-trackd-dashboard-widget.php:322
+msgid "Refresh"
+msgstr ""
+
+#: includes/class-trackd-settings.php:228
+msgid "The Website ID must be a UUID (e.g. 8f0c1a2b-3c4d-4e5f-8a9b-0c1d2e3f4a5b). The previous value was kept."
+msgstr ""
+
+#: includes/class-trackd-settings.php:238
+msgid "The server URL must start with https:// (http:// only for localhost or 127.0.0.1); addresses in private networks are not allowed. The previous value was kept."
+msgstr ""
+
+#: includes/class-trackd-settings.php:283
+msgid "The API key must look like tp_ followed by 40 hex characters. The previous value was kept."
+msgstr ""
+
+#: includes/class-trackd-settings.php:284
+msgid "The proxy key must look like tpk_ followed by 40 hex characters. The previous value was kept."
+msgstr ""
+
+#: includes/class-trackd-settings.php:290
+msgid "Proxy mode needs a proxy key. Until you add one, the script keeps loading directly from the trackd server."
+msgstr ""
